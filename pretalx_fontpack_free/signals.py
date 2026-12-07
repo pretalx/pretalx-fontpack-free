@@ -21,6 +21,6 @@ def load_catalog():
     return catalog
 
 
-@receiver(register_fonts, dispatch_uid="fontpack_free_fonts")
+@receiver(register_fonts, dispatch_uid="pretalx_fontpack_free_fonts")
 def fontpack_free(sender, **kwargs):
     return load_catalog()
