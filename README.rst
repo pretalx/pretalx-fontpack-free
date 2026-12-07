@@ -15,8 +15,10 @@ Development setup
 
 4. Run ``pip install -e .`` within this directory to register this application with pretalx's plugin registry.
 
-5. Restart your local pretalx server. This plugin should show up in the plugin list shown on startup in the console.
-   You can now use the plugin from this repository for your events by enabling it in the 'plugins' tab in the settings.
+5. Add the plugin to the ``core_modules`` setting in the ``[site]`` section of your ``pretalx.cfg``, e.g.
+   ``core_modules=pretalx_fontpack_free``. The plugin will provide the fonts to all events on your instance.
+
+6. Restart your local pretalx server. This plugin should show up in the plugin list shown on startup in the console.
 
 Development commands
 ~~~~~~~~~~~~~~~~~~~~
@@ -56,6 +58,11 @@ install pretalx up front yourself:
 ``just install-pretalx``
     Install the latest pretalx from git (runs before tests if no pretalx is installed).
 
+
+Security
+--------
+
+Please report security issues to security@pretalx.com.
 
 License
 -------
